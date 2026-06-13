@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produits - SONGE KILOLO</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-crown" style="color: #d946a6;"></i> SONGE KILOLO
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="produits.html">Produits</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">À propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link position-relative" href="panier.html">
+                            <i class="fas fa-shopping-cart"></i> Panier
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="bg-light py-5">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-2" style="color: #d946a6;">Notre Catalogue</h1>
+            <p class="lead text-muted">Découvrez notre sélection premium de perruques</p>
+        </div>
+    </section>
+
+    <!-- Produits et Filtres -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Filtres -->
+                <div class="col-lg-3 mb-4">
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <h5 class="card-title mb-4" style="color: #d946a6;">Filtres</h5>
+                            <div class="mb-4">
+                                <h6 class="fw-bold mb-3">Catégorie</h6>
+                                <div class="form-check">
+                                    <input class="form-check-input category-filter" type="checkbox" value="longues" id="longues">
+                                    <label class="form-check-label" for="longues">Longues</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input category-filter" type="checkbox" value="courtes" id="courtes">
+                                    <label class="form-check-label" for="courtes">Courtes</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input category-filter" type="checkbox" value="colorees" id="colorees">
+                                    <label class="form-check-label" for="colorees">Colorées</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input category-filter" type="checkbox" value="naturelles" id="naturelles">
+                                    <label class="form-check-label" for="naturelles">Naturelles</label>
+                                </div>
+                            </div>
+                            <div class="mb-4">
+                                <h6 class="fw-bold mb-3">Prix</h6>
+                                <div class="form-check">
+                                    <input class="form-check-input price-filter" type="checkbox" value="0-100" id="price1">
+                                    <label class="form-check-label" for="price1">0 - 100€</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input price-filter" type="checkbox" value="100-200" id="price2">
+                                    <label class="form-check-label" for="price2">100 - 200€</label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input price-filter" type="checkbox" value="200-500" id="price3">
+                                    <label class="form-check-label" for="price3">200 - 500€</label>
+                                </div>
+                            </div>
+                            <button class="btn btn-outline-secondary w-100" onclick="resetFilters()">Réinitialiser</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produits -->
+                <div class="col-lg-9">
+                    <div class="row g-4" id="products-container">
+                        <!-- Les produits seront chargés par JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5 mt-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <h5 class="mb-3">SONGE KILOLO</h5>
+                    <p>Votre destination pour les perruques de qualité premium.</p>
+                    <div class="mt-3">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="mb-3">Navigation</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white text-decoration-none">Accueil</a></li>
+                        <li><a href="produits.html" class="text-white text-decoration-none">Produits</a></li>
+                        <li><a href="about.html" class="text-white text-decoration-none">À propos</a></li>
+                        <li><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="mb-3">Informations</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Conditions d'utilisation</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Politique de confidentialité</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Retours & Échanges</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="mb-3">Contact</h5>
+                    <p><i class="fas fa-phone"></i> +33 (0)1 23 45 67 89</p>
+                    <p><i class="fas fa-envelope"></i> contact@songekilolo.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Paris, France</p>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2025 SONGE KILOLO. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/produits.js"></script>
+</body>
+</html>

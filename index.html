@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SONGE KILOLO - Perruques Élégantes</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-crown" style="color: #d946a6;"></i> SONGE KILOLO
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="produits.html">Produits</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">À propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item">
+                        <a class="nav-link position-relative" href="panier.html">
+                            <i class="fas fa-shopping-cart"></i> Panier
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger" id="cart-count">0</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Slider/Bannière principale -->
+    <section class="hero-banner">
+        <div id="carouselHero" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active" style="background: linear-gradient(135deg, #d946a6 0%, #ec4899 100%);">
+                    <div class="container h-100 d-flex align-items-center">
+                        <div class="row w-100 align-items-center">
+                            <div class="col-lg-6">
+                                <h1 class="display-4 fw-bold text-white mb-4">Perruques Élégantes & Authentiques</h1>
+                                <p class="lead text-white mb-4">Transformez votre style avec nos collections premium</p>
+                                <a href="produits.html" class="btn btn-light btn-lg">
+                                    <i class="fas fa-shopping-bag"></i> Acheter Maintenant
+                                </a>
+                            </div>
+                            <div class="col-lg-6 text-center">
+                                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=500&h=500&fit=crop" alt="Perruque Premium" class="img-fluid rounded-3 shadow-lg" style="max-width: 400px;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item" style="background: linear-gradient(135deg, #ec4899 0%, #f472b6 100%);">
+                    <div class="container h-100 d-flex align-items-center">
+                        <div class="row w-100 align-items-center">
+                            <div class="col-lg-6">
+                                <h1 class="display-4 fw-bold text-white mb-4">Nouvelle Collection Été 2025</h1>
+                                <p class="lead text-white mb-4">Découvrez les couleurs tendance de la saison</p>
+                                <a href="produits.html" class="btn btn-light btn-lg">
+                                    <i class="fas fa-eye"></i> Voir les Nouveautés
+                                </a>
+                            </div>
+                            <div class="col-lg-6 text-center">
+                                <img src="https://images.unsplash.com/photo-1578149102327-636521ace20e?w=500&h=500&fit=crop" alt="Nouvelle Collection" class="img-fluid rounded-3 shadow-lg" style="max-width: 400px;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselHero" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselHero" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+    <!-- Produits populaires -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold" style="color: #d946a6;">Produits Populaires</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=400&h=400&fit=crop" class="card-img-top product-img" alt="Perruque Longue Blonde">
+                        <div class="card-body">
+                            <h5 class="card-title">Perruque Longue Blonde</h5>
+                            <p class="card-text text-muted small">Cheveux synthétiques premium</p>
+                            <p class="fw-bold" style="color: #d946a6; font-size: 1.25rem;">89,99€</p>
+                            <button class="btn btn-primary w-100" onclick="addToCart({id: 1, name: 'Perruque Longue Blonde', price: 89.99, image: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=400&h=400&fit=crop'})">
+                                <i class="fas fa-cart-plus"></i> Ajouter
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1588361211378-8786d6aa0688?w=400&h=400&fit=crop" class="card-img-top product-img" alt="Perruque Courte Châtain">
+                        <div class="card-body">
+                            <h5 class="card-title">Perruque Courte Châtain</h5>
+                            <p class="card-text text-muted small">Style moderne et naturel</p>
+                            <p class="fw-bold" style="color: #d946a6; font-size: 1.25rem;">79,99€</p>
+                            <button class="btn btn-primary w-100" onclick="addToCart({id: 2, name: 'Perruque Courte Châtain', price: 79.99, image: 'https://images.unsplash.com/photo-1588361211378-8786d6aa0688?w=400&h=400&fit=crop'})">
+                                <i class="fas fa-cart-plus"></i> Ajouter
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=400&h=400&fit=crop" class="card-img-top product-img" alt="Perruque Colorée Rose">
+                        <div class="card-body">
+                            <h5 class="card-title">Perruque Colorée Rose</h5>
+                            <p class="card-text text-muted small">Tendance et audacieuse</p>
+                            <p class="fw-bold" style="color: #d946a6; font-size: 1.25rem;">99,99€</p>
+                            <button class="btn btn-primary w-100" onclick="addToCart({id: 3, name: 'Perruque Colorée Rose', price: 99.99, image: 'https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=400&h=400&fit=crop'})">
+                                <i class="fas fa-cart-plus"></i> Ajouter
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="card product-card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1578149102327-636521ace20e?w=400&h=400&fit=crop" class="card-img-top product-img" alt="Perruque Naturelle Brune">
+                        <div class="card-body">
+                            <h5 class="card-title">Perruque Naturelle Brune</h5>
+                            <p class="card-text text-muted small">Cheveux humains authentiques</p>
+                            <p class="fw-bold" style="color: #d946a6; font-size: 1.25rem;">149,99€</p>
+                            <button class="btn btn-primary w-100" onclick="addToCart({id: 4, name: 'Perruque Naturelle Brune', price: 149.99, image: 'https://images.unsplash.com/photo-1578149102327-636521ace20e?w=400&h=400&fit=crop'})">
+                                <i class="fas fa-cart-plus"></i> Ajouter
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Témoignages clients -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold" style="color: #d946a6;">Témoignages Clients</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card testimonial-card shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <i class="fas fa-star" style="color: #ffc107;"></i>
+                                <i class="fas fa-star" style="color: #ffc107;"></i>
+                                <i class="fas fa-star" style="color: #ffc107;"></i>
+                                <i class="fas fa-star" style="color: #ffc107;"></i>
+                                <i class="fas fa-star" style="color: #ffc107;"></i>
+                            </div>
+                            <p class="card-text">"Produit de qualité exceptionnelle ! Je suis très satisfaite de mon achat. Livraison rapide et service impeccable."</p>
+                            <p class="fw-bold mb-0">- Marie D.</p>
+                            <small class="text-muted">Cliente depuis 2 ans</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card testimonial-card shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <i class="fas fa-star" style="color: #ffc107;"></i>
+                                <i class="fas fa-star" style="color: #ffc107;"></i>
+                                <i class="fas fa-star" style="color: #ffc107;"></i>
+                                <i class="fas fa-star" style="color: #ffc107;"></i>
+                                <i class="fas fa-star" style="color: #ffc107;"></i>
+                            </div>
+                            <p class="card-text">"Les perruques SONGE KILOLO sont magnifiques ! Elles ont transformé mon look. Je recommande vivement !"</p>
+                            <p class="fw-bold mb-0">- Sophie T.</p>
+                            <small class="text-muted">Cliente premium</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card testimonial-card shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <i class="fas fa-star" style="color: #ffc107;"></i>
+                                <i class="fas fa-star" style="color: #ffc107;"></i>
+                                <i class="fas fa-star" style="color: #ffc107;"></i>
+                                <i class="fas fa-star" style="color: #ffc107;"></i>
+                                <i class="fas fa-star" style="color: #ffc107;"></i>
+                            </div>
+                            <p class="card-text">"Meilleure boutique en ligne ! Très profesionnel et collections variées. Je suis client régulier."</p>
+                            <p class="fw-bold mb-0">- Nathalie L.</p>
+                            <small class="text-muted">Cliente fidèle</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Avantages -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <div class="col-md-3">
+                    <div class="p-4">
+                        <i class="fas fa-shipping-fast fa-3x mb-3" style="color: #d946a6;"></i>
+                        <h5>Livraison Rapide</h5>
+                        <p class="text-muted">Expédition sous 48h</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="p-4">
+                        <i class="fas fa-shield-alt fa-3x mb-3" style="color: #d946a6;"></i>
+                        <h5>Garantie Qualité</h5>
+                        <p class="text-muted">Produits vérifiés</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="p-4">
+                        <i class="fas fa-undo fa-3x mb-3" style="color: #d946a6;"></i>
+                        <h5>Retour Facile</h5>
+                        <p class="text-muted">30 jours de garantie</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="p-4">
+                        <i class="fas fa-headset fa-3x mb-3" style="color: #d946a6;"></i>
+                        <h5>Support 24/7</h5>
+                        <p class="text-muted">À votre service</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5 mt-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <h5 class="mb-3">SONGE KILOLO</h5>
+                    <p>Votre destination pour les perruques de qualité premium.</p>
+                    <div class="mt-3">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="mb-3">Navigation</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white text-decoration-none">Accueil</a></li>
+                        <li><a href="produits.html" class="text-white text-decoration-none">Produits</a></li>
+                        <li><a href="about.html" class="text-white text-decoration-none">À propos</a></li>
+                        <li><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="mb-3">Informations</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Conditions d'utilisation</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Politique de confidentialité</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Retours & Échanges</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5 class="mb-3">Contact</h5>
+                    <p><i class="fas fa-phone"></i> +33 (0)1 23 45 67 89</p>
+                    <p><i class="fas fa-envelope"></i> contact@songekilolo.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Paris, France</p>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2025 SONGE KILOLO. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
